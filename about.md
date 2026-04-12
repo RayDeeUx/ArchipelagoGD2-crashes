@@ -12,7 +12,7 @@ Archipelago requires hosting to actually play it, so here's how! \
 3. Open the archipelago launcher and find the shortcut called “Generate Template Options” and click it, ignore the window that will pop up when you do this
 4. Go to the "Options Creator" shortcut, set a name (this will be the slot name field on the mod), scroll down to Geometry Dash, select your desired options, and click Export Options, then save the file to Archipelago's "Players" directory (usally C:\ProgramData\Archipelago\Players on windows but if you're unsure you can click the "Browse Files" shortcut).  
 5. Click on the "Generate" shortcut. This will generate the item randomization. If there is a "Fill.FillError", try regenerating again. If it persists please report it
-6. Head to https://archipelago.gg/uploads, upload the generated file in the Outputs folder of the Archipelago directory.
+6. Head to https://archipelago.gg/uploads, upload the generated file in the Outputs folder of the Archipelago directory (You can also host locally but that requires port forwarding and disabling firewall so I don't recommend it).
 7. After the server finishes setting up it will display a url that you put into the mod to ultimately connect! 
 \
 \
@@ -22,7 +22,7 @@ Also, you don't have to host if somebody else is hosting. They will likely tell 
 ## "What options are what??? Helloo???"
 Hover over the names to see their description. Also ultimates do nothing as of 1.0.0
 ## Progression (wip)
-All levels are locked by default, but the number unlocked is decided by what you set in the options. Each level you complete releases a check \
+All levels are locked by default, but the number unlocked is decided by what you set in the options. Each level you complete releases a check, every coin does aswell!\
 You can win by reaching 180 or more stars which will send out all of your unclaimed items! \
 If you enabled the check shop stetting, you can buy Archipelago items from the shop keepers shop - items will be at the last page. /
 This mod prioritizes main levels heavily. You can still progress using online levels, but you wont be able to send out items.
